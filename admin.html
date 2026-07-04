@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>لوحة التحكم | Vision Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= DASHBOARD ================= -->
+<div class="dashboard">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+<h2>Vision Admin</h2>
+
+<a href="#">📊 الإحصائيات</a>
+<a href="#">🎓 الدورات</a>
+<a href="#">👨‍🎓 الطلاب</a>
+<a href="#">⚙ الإعدادات</a>
+
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+<h1>إضافة دورة جديدة</h1>
+
+<div class="course-card">
+
+<input id="title" placeholder="اسم الدورة" style="width:100%;padding:10px;margin-bottom:10px;border-radius:10px;border:1px solid #ddd;">
+
+<textarea id="desc" placeholder="الوصف" style="width:100%;padding:10px;height:100px;border-radius:10px;border:1px solid #ddd;"></textarea>
+
+<button class="course-btn" onclick="addCourse()">إضافة الدورة</button>
+
+</div>
+
+<!-- LIST -->
+<h2 style="margin-top:30px;">الدورات الحالية</h2>
+<div id="list" class="courses-grid"></div>
+
+</main>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
